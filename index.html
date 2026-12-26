@@ -16,9 +16,7 @@
   <meta property="og:url" content="https://groomingpg.com/" />
   <meta property="og:title" content="GroomingPG — Šišanje i njega pasa u Podgorici" />
   <meta property="og:description" content="Profesionalno šišanje, kupanje i njega pasa u Podgorici. Miloša Jeknića 12. Radno vrijeme: 10:00 – 18:00. Zakažite termin na 068 012 911." />
-  <!-- Kada dodaš fajl u images/, otkomentariši i prilagodi naziv:
   <meta property="og:image" content="https://groomingpg.com/images/logo.png" />
-  -->
 
   <!-- Lokalni podaci za Google (LocalBusiness) -->
   <script type="application/ld+json">
@@ -27,6 +25,7 @@
     "@type": "LocalBusiness",
     "name": "GroomingPG",
     "url": "https://groomingpg.com/",
+    "image": "https://groomingpg.com/images/logo.png",
     "telephone": "+38268012911",
     "address": {
       "@type": "PostalAddress",
@@ -129,12 +128,16 @@
       gap: 16px;
     }
     .brand {
+      display: flex;
+      align-items: center;
       font-size: 1.45rem;
       color: var(--ink);
       text-decoration: none;
     }
-    .brand span {
-      color: var(--accent);
+    .brand img {
+      height: 44px;
+      width: auto;
+      display: block;
     }
     nav {
       display: flex;
@@ -462,7 +465,9 @@
   <!-- HEADER -->
   <header>
     <div class="nav-wrap">
-      <a href="#" class="brand">Grooming<span>PG</span></a>
+      <a href="#" class="brand">
+        <img src="images/logo.png" alt="GroomingPG — Šišanje i njega pasa u Podgorici" />
+      </a>
       <nav>
         <a href="#cjenovnik">Usluge i cijene</a>
         <a href="#kontakt">Kontakt</a>
