@@ -21,7 +21,7 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="GroomingPG — Šišanje i njega pasa u Podgorici" />
 
-  <!-- Lokalni podaci za Google (LocalBusiness) -->
+  <!-- Lokalni podaci za Google (LocalBusiness JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -37,10 +37,26 @@
       "postalCode": "81000",
       "addressCountry": "ME"
     },
-    "openingHours": "Mo-Su 10:00-18:00",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    ],
     "priceRange": "15€ - 20€",
     "sameAs": [
-      "https://www.instagram.com/groomingpg/"
+      "https://www.instagram.com/groomingpg/",
+      "https://www.facebook.com/GroomingPG"
     ]
   }
   </script>
@@ -365,6 +381,21 @@
       border-top: 1px solid var(--border);
       background: #ffffff;
     }
+    .footer-links {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
 
     /* MODAL ZA ZAKAZIVANJE (WA / VIBER / IG / POZIV) */
     .modal-backdrop {
@@ -591,6 +622,10 @@
 
   <footer>
     © <span id="year"></span> GroomingPG · Podgorica · Miloša Jeknića 12 · 068 012 911
+    <div class="footer-links">
+      <a href="https://www.instagram.com/groomingpg/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/GroomingPG" target="_blank" rel="noopener">Facebook</a>
+    </div>
   </footer>
 
   <!-- MODAL ZA ZAKAZIVANJE -->
