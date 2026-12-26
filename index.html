@@ -121,7 +121,7 @@
     .nav-wrap {
       max-width: 1120px;
       margin: 0 auto;
-      padding: 16px 20px;
+      padding: 8px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -130,14 +130,14 @@
     .brand {
       display: flex;
       align-items: center;
-      font-size: 1.45rem;
-      color: var(--ink);
       text-decoration: none;
     }
     .brand img {
-      height: 44px;
+      height: 82px;
+      max-width: 300px;
       width: auto;
       display: block;
+      object-fit: contain;
     }
     nav {
       display: flex;
@@ -431,6 +431,10 @@
       }
       .hero {
         padding-top: 32px;
+      }
+      .brand img {
+        height: 58px;
+        max-width: 220px;
       }
       nav a:not(.btn) {
         display: none;
